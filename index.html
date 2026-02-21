@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="tools">
+    <div class="circle"><div class="box red"></div></div>
+    <div class="circle"><div class="box yellow"></div></div>
+    <div class="circle"><div class="box green"></div></div>
+  </div>
+  <div class="scenario-content">
+    <div class="scenario-title">Friday 4:30 pm</div>
+    <p class="situation">Your manager assigns an urgent report due Monday morning. You have weekend plans and are exhausted from a long week.</p>
+    <div class="options">
+      <button onclick="show('r1a')">A) Accept and work the entire weekend</button>
+      <button onclick="show('r1b')">B) Reply: “I can provide a solid draft by Tuesday. Will that be acceptable?”</button>
+      <button onclick="show('r1c')">C) Agree, work late tonight and all weekend, but feel resentful</button>
+    </div>
+    <div id="r1a" class="result bad">You complete it, but sacrifice your whole weekend. You arrive Monday already fatigued with no real rest. Burnout risk increases significantly.</div>
+    <div id="r1b" class="result good">The deadline is usually adjusted to Tuesday. You preserve your weekend recovery, return Monday with better energy and focus. Effective boundary setting.</div>
+    <div id="r1c" class="result bad">You comply but harbor resentment. Emotional tension builds, contributing to early signs of burnout.</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="tools">
+    <div class="circle"><div class="box red"></div></div>
+    <div class="circle"><div class="box yellow"></div></div>
+    <div class="circle"><div class="box green"></div></div>
+  </div>
+  <div class="scenario-content">
+    <div class="scenario-title">After-hours notifications</div>
+    <p class="situation">You receive frequent Slack or Teams messages after 6 pm and on weekends, causing ongoing stress and constant checking.</p>
+    <div class="options">
+      <button onclick="show('r2a')">A) Keep notifications enabled in case something is urgent</button>
+      <button onclick="show('r2b')">B) Enable Do Not Disturb after 6 pm and update your status: “I respond during core hours (9–5)”</button>
+      <button onclick="show('r2c')">C) Mute most notifications but feel guilty afterward</button>
+    </div>
+    <div id="r2a" class="result bad">You never fully disconnect. Persistent anticipatory stress prevents proper recovery and raises long-term burnout risk.</div>
+    <div id="r2b" class="result good">Most colleagues respect the boundary. Critical matters still reach you. Improved detachment leads to lower stress and greater resilience.</div>
+    <div id="r2c" class="result ok">You gain some quiet time, but guilt diminishes the benefit. Better than option A, though less effective than clear communication.</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="tools">
+    <div class="circle"><div class="box red"></div></div>
+    <div class="circle"><div class="box yellow"></div></div>
+    <div class="circle"><div class="box green"></div></div>
+  </div>
+  <div class="scenario-content">
+    <div class="scenario-title">Excessive ongoing workload</div>
+    <p class="situation">Your workload is already heavy, yet additional tasks continue to arrive. You regularly work 10–12 hours daily with no extra compensation or recognition.</p>
+    <div class="options">
+      <button onclick="show('r3a')">A) Accept everything silently and continue working long hours</button>
+      <button onclick="show('r3b')">B) Request a meeting and state: “My current workload is not sustainable long-term. Which tasks should I deprioritize to maintain quality?”</button>
+      <button onclick="show('r3c')">C) Increase effort further in hopes that your dedication will be noticed</button>
+    </div>
+    <div id="r3a" class="result bad">You manage temporarily, but chronic overwork leads to severe exhaustion, cynicism, and eventual collapse.</div>
+    <div id="r3b" class="result good">Discussion frequently results in reprioritization or additional support. You maintain a manageable load and reduce burnout risk.</div>
+    <div id="r3c" class="result bad">Extra effort often goes unrecognized. Resentment and fatigue accelerate burnout.</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="tools">
+    <div class="circle"><div class="box red"></div></div>
+    <div class="circle"><div class="box yellow"></div></div>
+    <div class="circle"><div class="box green"></div></div>
+  </div>
+  <div class="scenario-content">
+    <div class="scenario-title">Unclear role expectations</div>
+    <p class="situation">Priorities and expectations shift frequently with no clear ranking or defined success criteria.</p>
+    <div class="options">
+      <button onclick="show('r4a')">A) Attempt to address all tasks simultaneously while guessing priorities</button>
+      <button onclick="show('r4b')">B) Request clarification in writing: “Could we define my top three priorities this quarter and the measures of success?”</button>
+      <button onclick="show('r4c')">C) Work additional hours to cover every possibility</button>
+    </div>
+    <div id="r4a" class="result bad">You become overstretched, leading to ongoing anxiety, inefficiency, and mental fatigue.</div>
+    <div id="r4b" class="result good">Clarity typically improves following the request. Focused effort reduces wasted energy and role-related stress.</div>
+    <div id="r4c" class="result bad">You expend effort broadly but often miss key objectives. Exhaustion accumulates without proportional results.</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="tools">
+    <div class="circle"><div class="box red"></div></div>
+    <div class="circle"><div class="box yellow"></div></div>
+    <div class="circle"><div class="box green"></div></div>
+  </div>
+  <div class="scenario-content">
+    <div class="scenario-title">Micromanagement or difficult colleague</div>
+    <p class="situation">Your manager requires constant oversight and frequent updates, or a colleague regularly creates interpersonal tension. This is emotionally draining.</p>
+    <div class="options">
+      <button onclick="show('r5a')">A) Endure it silently while attempting to demonstrate competence</button>
+      <button onclick="show('r5b')">B) Establish structure: “I will provide a daily summary at 4 pm for alignment without frequent interruptions. Does this work?” (escalate if necessary)</button>
+      <button onclick="show('r5c')">C) Respond defensively or with passive-aggressive behavior</button>
+    </div>
+    <div id="r5a" class="result bad">Unaddressed stress accumulates, leading to emotional exhaustion and cynicism toward work relationships.</div>
+    <div id="r5b" class="result good">Many respond positively to structured communication. You regain autonomy and reduce daily emotional strain.</div>
+    <div id="r5c" class="result bad">Conflict escalates, increasing tension and accelerating emotional burnout.</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
